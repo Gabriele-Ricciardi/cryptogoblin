@@ -299,7 +299,7 @@ class AES_128:
                 return self._encipherECB(pb)
             case 'CBC':
                 return self._encipherCBC(pb, IV)
-            case 'None':
+            case None:
                 return self._encipher(pb)
             
     def decrypt(self, cb: bytes, modOp: str = None, IV: bytes = None) -> bytes:
@@ -309,7 +309,7 @@ class AES_128:
                 return self._decipherECB(cb)
             case 'CBC':
                 return self._decipherCBC(cb, IV)
-            case 'None':
+            case None:
                 return self._decipher(cb)
             
     # +++ MODES OF OPERATION +++
